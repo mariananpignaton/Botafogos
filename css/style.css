@@ -1,0 +1,228 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: Arial, sans-serif;
+}
+
+html {
+   scroll-behavior: smooth;
+}
+
+body {
+   background-color: #cdcdcd; 
+   padding-top: 56px; 
+}
+
+.navbar {
+   background-color: #222 !important; 
+   border-bottom: 2px solid #ca5192; 
+}
+
+.nav-link {
+   color: white !important;
+   font-size: 18px !important;
+   transition: color 0.3s;
+}
+
+.nav-link:hover {
+   color: #ff67ed !important; 
+}
+
+section {
+   padding: 60px 20px;
+   text-align: center;
+}
+
+.bg-white.shadow-sm {
+   background-color: #ffffff !important;
+   border-radius: 10px;
+   padding: 30px;
+}
+
+.border-pink {
+   border-top: 5px solid #ca5192 !important;
+}
+
+#home {
+   background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+               url('../img/hino.jpg') center/cover no-repeat;
+   color: aliceblue;
+   height: 100vh;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+}
+
+#hino {
+   background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), 
+               url('../img/Fundo.jpg') center/cover no-repeat;
+   height: 80vh;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   border-radius: 15px;
+   margin: 20px 0;
+}
+
+#home h1 {
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   font-size: clamp(40px, 8vw, 80px); 
+   color: #ca5192;
+   text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+#home h2 {
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   color: #ca5192;
+}
+
+#home p {
+   font-size: 24px;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   color: #ffc4f1;
+   max-width: 800px;
+}
+
+h2 {
+   color: #ca5192;
+   margin-bottom: 20px;
+   font-weight: bold;
+}
+
+table {
+   background-color: white;
+}
+
+th {
+   background-color: #222 !important;
+   color: white !important;
+}
+
+tr:hover {
+   background-color: #ffccef !important; 
+}
+
+img {
+   width: 300px;
+   max-width: 100%;
+   border: 3px solid rgb(255, 180, 217);
+   border-radius: 10px;
+   margin-top: 15px;
+}
+
+video, audio {
+   border: 2px solid #ca5192;
+   border-radius: 8px;
+   background: #000;
+}
+
+form label {
+   font-weight: bold;
+   color: #333;
+}
+
+.form-control:focus {
+   border-color: #ca5192;
+   box-shadow: 0 0 0 0.25rem rgba(202, 81, 146, 0.25);
+}
+
+button, .btn-primary, .btn {
+   background-color: #fd6ba8 !important;
+   color: white !important;
+   border: none !important;
+   padding: 12px 25px;
+   font-weight: bold;
+   transition: all 0.4s ease;
+}
+
+button:hover, .btn:hover {
+   background-color: #ff3a8c !important;
+   transform: translateY(-2px);
+}
+
+footer {
+   background: #ff64a4 !important; 
+   color: white;
+}
+
+footer a {
+   color: white;
+   text-decoration: none;
+   font-weight: bold;
+}
+
+footer a:hover {
+   text-decoration: underline;
+   color: #222;
+}
+
+body.dark-theme {
+   background-color: #121212 !important;
+   color: #e0e0e0 !important;
+}
+
+body.dark-theme .bg-white.shadow-sm,
+body.dark-theme .quiz-card,
+body.dark-theme #lista-jogadores > div,
+body.dark-theme #lista-titulos > div,
+body.dark-theme #Copa,
+body.dark-theme #saiba-mais > div,
+body.dark-theme #feedback {
+   background-color: #1e1e1e !important;
+   color: #ffffff !important;
+}
+
+body.dark-theme table {
+   background-color: #252525 !important;
+   color: #ffffff !important;
+}
+body.dark-theme td {
+   color: #ffffff !important;
+   background-color: #252525 !important;
+}
+
+body.dark-theme form label,
+body.dark-theme .question-text {
+   color: #ffffff !important;
+}
+body.dark-theme .form-control {
+   background-color: #2d2d2d !important;
+   color: #ffffff !important;
+   border-color: #ca5192 !important;
+}
+
+.btn-opcao-quiz {
+   background-color: #f0f0f0;
+   color: #333;
+   border: 1px solid #ccc !important;
+   border-radius: 8px;
+   font-weight: normal;
+   cursor: pointer;
+   transition: all 0.2s ease;
+}
+.btn-opcao-quiz:hover {
+   background-color: #ca5192 !important;
+   color: white !important;
+   transform: translateX(5px);
+}
+body.dark-theme .btn-opcao-quiz {
+   background-color: #2d2d2d;
+   color: #fff;
+   border-color: #444 !important;
+}
+
+
+.scroll-animar {
+   opacity: 0;
+   transform: translateY(30px);
+   transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+
+.scroll-visivel {
+   opacity: 1;
+   transform: translateY(0);
+}
